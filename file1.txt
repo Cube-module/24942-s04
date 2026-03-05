@@ -1,3 +1,7 @@
 m01 first line
 m01 second line
 m02 bugfix
+m02 new task first line not finished
+m01 second line
+m02 new  task second line not ready
+
