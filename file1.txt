@@ -1,7 +1,10 @@
 m01 first line
 m01 second line
 m02 bugfix
+m05 new feature2 keep in file
 m02 new task first line not finished
+m05 new feature-2 keep file
 m01 second line
 m02 new  task second line not ready
+m05 new feature-2 keep in file
 
